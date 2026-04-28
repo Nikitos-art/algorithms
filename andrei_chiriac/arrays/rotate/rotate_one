@@ -1,0 +1,17 @@
+def swapWithFirst(arr, ind):
+    aux_value = arr[ind] 
+    arr[ind] = arr[0]  
+    arr[0] = aux_value
+
+def rotate(nums):
+    for i in range(1, len(nums)):
+        swapWithFirst(nums, i)
+    return nums
+
+
+input = [1, 2, 3, 4, 5]
+#output = [5, 1, 2, 3, 4]
+#input = [4, -2, 14, 1]
+print(rotate(input))
+#input = [4, -2, 14, 1]
+# output = [1, 4, -2, 14]

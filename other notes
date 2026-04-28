@@ -1,0 +1,27 @@
+Architecture
+
+Tailwind css CDN - Bootstrap
+VUE CDN
+Firebase Nosql -> Auth -> comment -> like -> image
+DRF - Swagger
+Django templates
+Postgres -> articles -> users
+Docker -> Postgres -> PgAdmin -> Django
+
+
+Materials for reading
+Read about OOP
+Read about SOLID
+Investigate how browsers work https://habr.com/ru/post/529252/
+Overview of relational databases and DBMS * DBMS & SQL Tutorial for Beginners (read entire course)
+Data Modelling
+SQL * SQL Tutorial
+Postgres SQL (Metanit)
+Overview of backend development 1. Client-Server_Model
+An overview of HTTP
+Best practices for REST API design
+CRUD
+Postman
+Working with ORM 1. Object-relational mapping
+Why should you use the repository pattern
+Django transactons
